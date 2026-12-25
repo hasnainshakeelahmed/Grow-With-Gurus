@@ -10,7 +10,6 @@ Made by [Hasnain Shakeel Ahmed](https://wa.me/923707519482).
 • Real Grow With Gurus logo and mentor photos
 • Batch 6 admissions focus with services, FAQs and an interest form
 • Detailed scholar profiles for every mentor
-• Interactive journey section from Pakistani cities to Europe, China, America and Saudi Arabia
 • Pakistani universities collaboration section
 • Scholarship Deadline Board with honest deadline status and WhatsApp guidance buttons
 • Results Wall with country and scholarship filters, built from success stories
