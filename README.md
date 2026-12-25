@@ -12,7 +12,9 @@ Made by [Hasnain Shakeel Ahmed](https://wa.me/923707519482).
 • Detailed scholar profiles for every mentor
 • Interactive journey section from Pakistani cities to Europe, China, America and Saudi Arabia
 • Pakistani universities collaboration section
-• Admin panel concept for scholars, mentors, batches, success stories and site content
+• Scholarship Deadline Board with honest deadline status and WhatsApp guidance buttons
+• Results Wall with country and scholarship filters, built from success stories
+• PIN protected admin panel concept for scholars, mentors, batches, success stories, deadline board items and site content
 • Dark mode with remembered theme choice
 • Mobile friendly and desktop friendly layout
 
@@ -24,7 +26,7 @@ For GitHub Pages, publish from the `main` branch and use the repository root as 
 
 ## Admin panel note
 
-The admin panel in this concept saves edits in the browser on the same device. It also supports data export, data import and reset for demonstration.
+The admin panel in this concept is protected by a demo PIN shared privately with the Grow With Gurus team. It saves edits in the browser on the same device and also supports data export, data import and reset for demonstration. The PIN is a casual access gate for the concept, not production security.
 
 A live production version should connect the same admin experience to secure team login, a database and cloud photo storage. That will let authorised team members publish updates for every visitor.
 
